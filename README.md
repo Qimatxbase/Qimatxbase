@@ -27,4 +27,4 @@ I'm **Khanh Hoang (Qimatx) Nguyen**, based in Sydney, Australia. I'm looking for
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/qimatxnguyen/) · [Email](mailto:hoangnkda.au@gmail.com) · [Portfolio](https://qimatxbase.github.io/)
+[LinkedIn](https://www.linkedin.com/in/qimatxnguyen/) · [Email](mailto:hoangnkda@gmail.com) · [Portfolio](https://qimatxbase.github.io/)
